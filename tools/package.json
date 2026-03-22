@@ -1,0 +1,8 @@
+{
+  "name": "omarchy-dev-themes-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "culori": "^4.0.0"
+  }
+}
