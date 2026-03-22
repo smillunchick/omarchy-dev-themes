@@ -37,7 +37,7 @@ Industrial design — neutral gray backbone with vivid categorical accents.
 ## Install
 
 ```bash
-git clone https://github.com/samm/omarchy-dev-themes.git
+git clone https://github.com/smillunchick/omarchy-dev-themes.git
 cd omarchy-dev-themes
 ./install.sh
 ```
