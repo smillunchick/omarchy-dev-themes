@@ -1,0 +1,14 @@
+# Lattice Theme Wallpaper Attribution
+# Same source images used for both lattice-dark and lattice-light (color-graded with different CLUTs)
+# All images are 2560x1440, processed with lutgen CLUT color grading
+
+01-neon-geometric-diamond.jpg | Martin Martz | https://unsplash.com/photos/a-dark-background-with-a-purple-geometric-design-Wa-3T6d0rBo | Unsplash License
+02-dark-triangular-planes.jpg | Martin Martz | https://unsplash.com/photos/a-blue-and-purple-abstract-background-with-lines-RhF4D_sw6gk | Unsplash License
+03-teal-geometric-cubes.jpg | Pawel Czerwinski | https://unsplash.com/photos/a-black-and-blue-abstract-background-with-squares-and-rectangles-O_lLr6e8NtQ | Unsplash License
+04-purple-mesh-grid.jpg | Pexels contributor | https://www.pexels.com/photo/vibrant-purple-metal-grid-texture-36346051/ | Pexels License
+05-blue-wireframe-grid.jpg | Jan Habarta | https://unsplash.com/photos/un-fondo-azul-oscuro-con-un-patron-de-cuadricula-aNi8btgNhzg | Unsplash License
+06-purple-topology-curves.jpg | Pawel Czerwinski | https://unsplash.com/photos/a-purple-abstract-background-with-curves-1A_dO4TFKgM | Unsplash License
+07-shattered-geometry.jpg | Pexels contributor | https://www.pexels.com/photo/a-purple-and-blue-abstract-background-with-shattered-glass-26559580/ | Pexels License
+08-purple-geometric-lattice.jpg | Logan Voss | https://unsplash.com/photos/abstract-geometric-pattern-with-a-purple-and-green-gradient-uwha5qfWxr4 | Unsplash License
+09-plasma-node-graph.jpg | Pexels contributor | https://www.pexels.com/photo/vivid-plasma-ball-with-purple-energy-arcs-33596415/ | Pexels License
+10-voronoi-cells.jpg | Unknown | https://wallup.net/wp-content/uploads/2016/07/20/42180-blurred-Voronoi_diagram.jpg | CC0 / Public Domain
